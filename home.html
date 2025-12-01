@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Efrelyn Salomag Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <nav class="navbar">
+        <div class="logo">EN-<span>EN</span></div>
+
+        <!-- Hamburger menu for mobile -->
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <!-- Navigation links -->
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+        </ul>
+
+        <!-- Right buttons -->
+        <div class="right-buttons" id="right-buttons">
+            <a href="#contact" class="contact-btn">Contact Me</a>
+            <a href="auth.html" class="log-out">Log Out</a>
+        </div>
+    </nav>
+</header>
+
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <p class="hi">Hi</p>
+            <h1>I'm <span>Efrelyn Salomag</span><br>an Aspiring Web Developer</h1>
+            <p class="description">
+                Passionate about creating clean, responsive, and user-friendly websites.
+                I love turning ideas into functional designs and continuously improving
+                my skills as I grow in the field of web development.
+            </p>
+
+            <div class="btn-group">
+                <a class="btn black-btn" href="#contact">Hire Me</a>
+            </div>
+        </div>
+
+        <div class="hero-img">
+            <img src="profil.jpg" alt="profile photo">
+        </div>
+    </section>
+
+   <!-- ABOUT SECTION -->
+<section id="about" class="about">
+    <div class="about-container">
+        <h2>About Me</h2>
+        <p class="about-text">
+            I am <span>Efrelyn Salomag</span>, an 18-year-old first-year student at 
+            <span>Caraga State University - Cabadbaran Campus (CSUCC)</span>, currently pursuing 
+            a <span>Bachelor of Science in Information Technology (BSIT)</span>.  
+            With a strong passion for technology and design, I aspire to become a 
+            <span>skilled web developer</span>, creating innovative, responsive, and engaging digital experiences.
+        </p>
+        <p class="about-text">
+            I enjoy <span>learning new skills</span>, experimenting with creative projects, and continuously improving my knowledge 
+            in areas like <span>HTML, CSS, JavaScript, and Python</span>. I am curious, dedicated, and always open to challenges, 
+            believing that hard work and creativity can make a meaningful impact in the tech world.
+        </p>
+    </div>
+</section>
+
+<!-- ================= SKILLS SECTION ================= -->
+<section id="skills" class="skills">
+    <h2>My Technical Skills</h2>
+
+    <div class="skills-slider">
+        <div class="skill-track" id="skill-track">
+            <!-- Skill Cards -->
+            <div class="skill">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML">
+                <p>HTML</p>
+                <div class="progress">
+                    <div class="progress-bar" style="--skill-level: 30%;"></div>
+                </div>
+                <span class="percentage">30%</span>
+            </div>
+
+            <div class="skill">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS">
+                <p>CSS</p>
+                <div class="progress">
+                    <div class="progress-bar" style="--skill-level: 10%;"></div>
+                </div>
+                <span class="percentage">10%</span>
+            </div>
+
+            <div class="skill">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+                <p>JavaScript</p>
+                <div class="progress">
+                    <div class="progress-bar" style="--skill-level: 10%;"></div>
+                </div>
+                <span class="percentage">10%</span>
+            </div>
+
+            <div class="skill">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+                <p>Python</p>
+                <div class="progress">
+                    <div class="progress-bar" style="--skill-level: 10%;"></div>
+                </div>
+                <span class="percentage">10%</span>
+            </div>
+
+            <div class="skill">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">
+                <p>Java</p>
+                <div class="progress">
+                    <div class="progress-bar" style="--skill-level: 10%;"></div>
+                </div>
+                <span class="percentage">10%</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact">
+    <div class="contact-container">
+        <h2>Contact Me</h2>
+        <p class="contact-text">
+        
+            Feel free to send me a message.
+        </p>
+
+        <form class="contact-form">
+            <div class="input-group">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+            </div>
+
+            <textarea placeholder="Your Message..." required></textarea>
+
+            <button type="submit" class="contact-btn-send">Send Message</button>
+        </form>
+
+        <div class="social-links">
+            <a href="https://facebook.com/" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook">
+            </a>
+            <a href="https://instagram.com/" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram">
+            </a>
+            <a href="https://linkedin.com/" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn">
+            </a>
+        </div>
+    </div>
+</section>
+
+
+    <script src="as.js"   ></script>
+
+
+    
+</body>
+</html>
